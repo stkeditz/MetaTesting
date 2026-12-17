@@ -9,7 +9,7 @@ sudo apt-get update && sudo apt-get upgrade -y
 
 ### 📥 **Step 2 ➤ Clone the Repository**
 ```bash
-git clone MetaTesting && cd MetaTesting
+git clone https://github.com/stkeditz/MetaTesting && cd MetaTesting
 ```
 
 ### ⚙️ **Step 3 ➤ Install Requirements**
