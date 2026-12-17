@@ -7,10 +7,8 @@
 sudo apt-get update && sudo apt-get upgrade -y
 ```
 
-### 📥 **Step 2 ➤ Clone the Repository**
-```bash
-git clone https://github.com/stkeditz/MetaTesting && cd MetaTesting
-```
+- Clone the repository by :
+`git clone https://github.com/stkeditz/MetaTesting && cd MetaTesting`
 
 ### ⚙️ **Step 3 ➤ Install Requirements**
 ```bash
